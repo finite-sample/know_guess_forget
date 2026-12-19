@@ -1,0 +1,28 @@
+# Generated from https://github.com/soodoku/soodoku.github.io/blob/main/research/catalog.json
+# Edit the catalog, not this file.
+cff-version: 1.2.0
+message: If you use these materials, please cite the paper.
+title: "Replication materials for: Guessing and Forgetting: A Latent Class Model for Measuring Learning"
+authors:
+  - given-names: "Ken"
+    family-names: "Cor"
+  - given-names: "Gaurav"
+    family-names: "Sood"
+repository-code: "https://github.com/finite-sample/know_guess_forget"
+url: "https://gsood.com/research/guessing-and-forgetting-a-latent-class-model-for-measuring-learning/"
+preferred-citation:
+  type: article
+  title: "Guessing and Forgetting: A Latent Class Model for Measuring Learning"
+  authors:
+    - given-names: "Ken"
+      family-names: "Cor"
+    - given-names: "Gaurav"
+      family-names: "Sood"
+  journal: "Political Analysis"
+  volume: "24"
+  issue: "2"
+  start: "226"
+  end: "242"
+  year: 2016
+  doi: "10.1093/pan/mpw010"
+  url: "https://doi.org/10.1093/pan/mpw010"
