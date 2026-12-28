@@ -15,7 +15,8 @@ This repository reproduces Cor and Sood's
 [2016 Political Analysis paper](https://doi.org/10.1093/pan/mpw010) with the
 maintained [`guess`](https://github.com/finite-sample/guess) package. The model
 uses before-and-after responses to distinguish knowledge, guessing, and
-“don't know” states, allowing both learning and forgetting.
+“don't know” states. It assumes that people who know the answer before
+deliberation still know it afterward.
 
 ## Data and research design
 
@@ -33,7 +34,9 @@ knowledge-index reliability and gender gaps. It pins `guess` 0.8.0 at commit
 
 ## Key findings
 
-The mean learning and reliability estimates reproduce the paper after rounding.
+The item means and average reliability reproduce the paper after rounding.
+The [poll-level comparison](docs/paper-comparison.md#poll-level-learning)
+explains why the abstract's 13% adjustment remains unverified.
 The current item-level mean learning estimate is about 21 percentage points
 with the latent-class model, compared with 16 points for raw score changes.
 Reliability rises in 18 of the 23 polls. Two diagnostics differ: the share of
@@ -56,7 +59,7 @@ coefficient. Learning means in this table weight each of the 177 items equally.
 The table describes estimates and diagnostic shares, without uncertainty
 intervals. The [full comparison](tabs/paper_comparison.csv) identifies the
 manuscript page for each benchmark and reports gender gaps using the paper's
-male-minus-female convention. Poll-specific estimates are in
+male-minus-female convention and participant-level model. Poll-specific estimates are in
 [tabs/poll_level.csv](tabs/poll_level.csv) and [figs/learning.png](figs/learning.png).
 
 ## Reproduce

@@ -8,7 +8,7 @@ metric,paper,deposit,paper_page
 "Items where LCA exceeds raw",0.785,0.807909604519774,18
 "Items where standard correction exceeds raw",0.65,0.6497175141242938,18
 "Items fitting LCA",0.831,0.831,23
-"Male-minus-female T1 raw knowledge gap",0.067,0.06957169524872013,21
-"Male-minus-female T1 LCA knowledge gap",0.039,0.03913817367125555,21
-"Male-minus-female raw learning gap",-0.022,-0.022130018602282947,20
-"Male-minus-female LCA learning gap",-0.007,-0.0054626655333988895,20
+"Male-minus-female T1 raw knowledge gap",0.067,0.06724195838215657,21
+"Male-minus-female T1 LCA knowledge gap",0.039,0.03904840928097381,21
+"Male-minus-female raw learning gap",-0.022,-0.02158686085007668,20
+"Male-minus-female LCA learning gap",-0.007,-0.006994649533623554,20

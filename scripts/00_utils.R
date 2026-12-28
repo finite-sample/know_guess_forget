@@ -166,6 +166,12 @@ analyze_poll <- function(poll_data, file, poll) {
     item = item_results,
     poll = poll_results,
     gender = gender_results,
+    people = tibble::tibble(
+      poll = poll, female = poll_data$female,
+      raw_knowledge = raw_people$knowledge, raw_learning = raw_people$learning,
+      lca_knowledge = lca_people$adjusted_knowledge,
+      lca_learning = lca_people$adjusted_learning
+    ),
     reliability = reliability_results
   )
 }
