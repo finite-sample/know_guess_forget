@@ -7,3 +7,11 @@ test_that("benchmark comparison matches metrics even when rows are reordered", {
   duplicates <- dplyr::bind_rows(benchmarks, benchmarks)
   expect_error(compare_benchmarks(duplicates, c(first = 1, second = 2)))
 })
+
+test_that("gender benchmarks use the deposited participant model", {
+  comparison <- read_tab("paper_comparison.csv")
+  gaps <- comparison[startsWith(comparison$metric, "Male-minus-female"), ]
+  expect_equal(nrow(gaps), 4)
+  expect_equal(round(gaps$deposit, 3), gaps$paper)
+  expect_equal(round(gaps$current_guess, 3), gaps$paper)
+})
