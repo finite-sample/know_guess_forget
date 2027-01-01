@@ -115,11 +115,11 @@ for Measuring Learning.” *Political Analysis* 24(2): 226–242.
 
 ## 🔗 Adjacent Repositories
 
-- [finite-sample/guess](https://github.com/finite-sample/guess) — Adjust naive estimates of learning for guessing
+- [finite-sample/guess](https://github.com/finite-sample/guess) — R package to estimate learning from pre/post knowledge tests, adjusting for lucky guesses and don't-know answers
 - [finite-sample/know_gains](https://github.com/finite-sample/know_gains) — Measuring Learning in Informative Processes \(Luskin, Helfer, Sood\)
-- [finite-sample/know_pgap_format](https://github.com/finite-sample/know_pgap_format) — How do \(biased\) guessing encouraging features and guessing agnostic coding techniques affect the partisan gap?
-- [finite-sample/know_hidden](https://github.com/finite-sample/know_hidden) — Mis-measuring Political Knowledge? Do People Know More—or Even Less—about Politics than Commonly Thought?
-- [finite-sample/know_pgap_cues](https://github.com/finite-sample/know_pgap_cues) — Partisan cues and evaluations of the same economic information \(Roush and Sood\)
+- [finite-sample/know_serious](https://github.com/finite-sample/know_serious) — Replication materials for "You Cannot be Serious: The Impact of Accuracy Incentives on Partisan Bias in Reports of Economic Perceptions" \(Quarterly Journal of Political Science, 2015\)
+- [finite-sample/know_motivated](https://github.com/finite-sample/know_motivated) — Replication materials for "Motivated Responding in Studies of Factual Learning" \(Political Behavior, 2018\)
+- [finite-sample/know_pgap_format](https://github.com/finite-sample/know_pgap_format) — Replication materials for "A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap" \(Public Opinion Quarterly, 2025\)
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
